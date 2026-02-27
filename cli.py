@@ -181,8 +181,7 @@ def main():
         - Categorize them by using specific labels.
         
         [bold]Connect with the author:[/bold]
-        - 📂 [link=https://github.com/yashksaini-coder]GitHub[/link]
-        - 🌐 [link=https://twitter.com/yash_k_saini]Twitter[/link]
+        - 📂 [link=https://github.com/TanjimSumit]GitHub[/link]
         """,
         style="green"
     )
